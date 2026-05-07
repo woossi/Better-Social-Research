@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.venv/
+venv/
+
+# 로컬 키와 개인 환경 파일
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+
+# 대용량 원문 KB와 생성 산출물은 공개 repo에 포함하지 않는다.
+graphify-legal-wiki/
+mvp/data/*.json
+mvp/visualizations/*.html
+
+# 로컬 실행 로그/임시 파일
+*.log
+tmp/
+dist/
+build/

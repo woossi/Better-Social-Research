@@ -1,0 +1,2 @@
+area_id,area_level,admin_code,admin_code_type,area_name,sido_code,sigungu_code,emd_code,valid_from,valid_to,is_active,parent_code,source,source_date
+legal_dong:1168010100,legal_dong,1168010100,legal_dong,서울특별시 강남구 역삼동,11,11680,11680101,,,true,1168000000,행정표준코드관리시스템 법정동 코드 전체자료,20260425
